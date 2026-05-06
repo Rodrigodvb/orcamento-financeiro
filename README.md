@@ -17,90 +17,88 @@
 Aplicação web full stack para gerenciamento de finanças pessoais, permitindo o controle de receitas e despesas com visualização em gráficos e interface moderna.
 
 ## 🚀 Funcionalidades
-✅ Cadastro de receitas e despesas
-✅ Listagem de transações em tempo real
-✅ Edição e exclusão de registros
-✅ Cálculo automático do saldo
-✅ Gráfico de receitas vs despesas
-✅ Gráfico de gastos por categoria
-✅ Interface responsiva (mobile e desktop)
+&emsp;✅ Cadastro de receitas e despesas<br>
+&emsp;✅ Listagem de transações em tempo real<br>
+&emsp;✅ Edição e exclusão de registros<br>
+&emsp;✅ Cálculo automático do saldo<br>
+&emsp;✅ Gráfico de receitas vs despesas<br>
+&emsp;✅ Gráfico de gastos por categoria<br>
+&emsp;✅ Interface responsiva (mobile e desktop)
 
 ## 🛠 Tecnologias Utilizadas
-### 🔹 Backend
-Node.js
-Express
-MySQL
-dotenv
-### 🔹 Frontend
-HTML5
-CSS3
-JavaScript
-Chart.js
+### &emsp; 🔹 Backend<br>
+&emsp;&emsp;Node.js<br>
+&emsp;&emsp;Express<br>
+&emsp;&emsp;MySQL<br>
+&emsp;&emsp;dotenv<br>
+### &emsp; 🔹 Frontend<br>
+&emsp;&emsp;HTML5<br>
+&emsp;&emsp;CSS3<br>
+&emsp;&emsp;JavaScript<br>
+&emsp;&emsp;Chart.js<br>
 
 ## 📂 Estrutura do Projeto
-/backend
-  ├── server.js
-  ├── db.js
-  └── routes/
-      └── transacoes.js
+/backend<br>
+&emsp;&emsp;  ├── server.js<br>
+&emsp;&emsp;  ├── db.js<br>
+&emsp;&emsp;  └── routes/<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;      └── transacoes.js<br>
 
-/frontend
-  ├── index.html
-  ├── style.css
-  └── app.js
+/frontend<br>
+&emsp;&emsp;  ├── index.html<br>
+&emsp;&emsp;  ├── style.css<br>
+&emsp;&emsp;  └── app.js<br>
 
 ## ⚙️ Configuração do Ambiente
-1. Clone o repositório
-git clone https://github.com/Rodrigodvb/orcamento-financeiro.git
-2. Instale as dependências
-npm install
-3. Configure o arquivo .env
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=sua_senha
-DB_NAME=orcamento_financeiro
+&emsp;1. Clone o repositório<br>
+&emsp;&emsp;git clone https://github.com/Rodrigodvb/orcamento-financeiro.git<br>
+&emsp;2. Instale as dependências<br>
+&emsp;&emsp;npm install<br>
+&emsp;3. Configure o arquivo .env<br>
+&emsp;&emsp;DB_HOST=localhost<br>
+&emsp;&emsp;DB_USER=root<br>
+&emsp;&emsp;DB_PASSWORD=sua_senha<br>
+&emsp;&emsp;DB_NAME=orcamento_financeiro<br>
 
-### 🗄️ Banco de Dados
-CREATE DATABASE orcamento_financeiro;
+## 🗄️ Banco de Dados
+&emsp;CREATE DATABASE orcamento_financeiro;<br>
 
-USE orcamento_financeiro;
+&emsp;USE orcamento_financeiro;<br>
 
-CREATE TABLE transacoes (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    descricao VARCHAR(255),
-    valor DECIMAL(10,2),
-    tipo ENUM('receita','despesa'),
-    categoria VARCHAR(100),
-    data DATE
+&emsp;CREATE TABLE transacoes (<br>
+&emsp;&emsp;&emsp;    id INT AUTO_INCREMENT PRIMARY KEY,<br>
+&emsp;&emsp;&emsp;    descricao VARCHAR(255),<br>
+&emsp;&emsp;&emsp;    valor DECIMAL(10,2),<br>
+&emsp;&emsp;&emsp;    tipo ENUM('receita','despesa'),<br>
+&emsp;&emsp;&emsp;    categoria VARCHAR(100),<br>
+&emsp;&emsp;&emsp;    data DATE<br>
 );
 
 ## ▶️ Como Executar
-🔹 Backend
-node backend/server.js
-🔹 Frontend
+&emsp;🔹 Backend<br>
+&emsp;&emsp;&emsp;node backend/server.js<br>
 
-Abra:
-
-frontend/index.html
-
-ou use Live Server.
+&emsp;🔹 Frontend<br>
+&emsp;&emsp;Abra:<br>
+&emsp;&emsp;&emsp;frontend/index.html ou use Live Server.
 
 ## 📊 Gráficos
 📌 Receitas vs Despesas
 📌 Por Categoria
 
 ## 📱 Responsividade
-Desktop
-Tablet
-Celular
+&emsp;Desktop<br>
+&emsp;Tablet<br>
+&emsp;Celular<br>
 
 ## 🧠 Melhorias Futuras
-🔐 Login (JWT)
-📅 Filtro por período
-📈 Evolução mensal
-🌙 Dark mode
-🪟 Modal de edição
+&emsp;🔐 Login (JWT)<br>
+&emsp;📅 Filtro por período<br>
+&emsp;📈 Evolução mensal<br>
+&emsp;🌙 Dark mode<br>
+&emsp;🪟 Modal de edição<br>
 
 ## 👨‍💻 Autor
-Rodrigo Barbosa
+&emsp;Rodrigo Barbosa<br>
+
 Projeto para estudo de desenvolvimento full stack.
