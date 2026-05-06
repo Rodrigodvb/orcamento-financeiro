@@ -1,0 +1,179 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f1f3f6;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 0 auto 20px;
+}
+
+form input,
+form select,
+form button {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+#saldo {
+    display: block;
+    text-align: center;
+    font-size: 24px;
+    color: #2e7d32;
+    margin-top: 10px;
+}
+
+canvas {
+    display: block;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+/* Container Principal */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "form lista"
+        "graficos graficos";
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Áreas */
+.form-area {
+    grid-area: form;
+}
+.form-area form {
+    display: flex;
+    flex-direction: column;
+}
+
+.lista-area {
+    grid-area: lista;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.graficos-area {
+    grid-area: graficos;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Lista */
+#lista {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.saldo-card {
+    text-align: center;
+    font-size: 22px;
+    color: #2e7d32;
+}
+
+#lista {
+    list-style: none;
+    padding: 0;
+}
+
+#lista li {
+    background: white;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: transform 0.1s ease;
+}
+
+#lista li:hover {
+    transform: scale(1.02);
+}
+
+.receita {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.despesa {
+    color: #c62828;
+    font-weight: bold;
+}
+
+.botoes button {
+    margin-left: 5px;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.editar {
+    background: #ff9800;
+    color: white;
+}
+
+.excluir {
+    background: #e53935;
+    color: white;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "form"
+        "lista"
+        "graficos";
+    }
+    
+    .graficos-area {
+        grid-template-columns: 1fr;
+    }
+}

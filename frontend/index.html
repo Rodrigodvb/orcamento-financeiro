@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orçamento Financeiro</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>Orçamento Financeiro</h1>
+
+    <div class="container">
+
+        <!-- Esquerda: Form -->
+        <div class="form-area card">
+            <h2>Nova Transação</h2>
+            <form id="form">
+                <input type="text" id="descricao" placeholder="Descrição" required>
+                <input type="number" id="valor" placeholder="Valor" required>
+
+                <select id="tipo">
+                    <option value="receita">Receita</option>
+                    <option value="despesa">Despesa</option>
+                </select>
+
+                <input type="text" id="categoria" placeholder="Categoria">
+                <input type="date" id="data" required>
+
+                <button type="submit">Adicionar</button>
+            </form>
+        </div>
+
+        <div class="card saldo-card">
+            <h2>Saldo</h2>
+            <p id="saldo">R$ 0</p>
+        </div>
+
+        <div class="lista-area card">
+            <h2>Transações</h2>
+            <ul id="lista"></ul>
+        </div>
+
+        <!-- Abaixo: Gráficos-->
+        <div class="graficos-area">
+            <div class="card">
+                <h3>Resumo Geral</h3>
+                <canvas id="grafico"></canvas>
+            </div>
+            <div class="card">
+                <h3>Categorias</h3>
+                <canvas id="graficoCategoria"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
